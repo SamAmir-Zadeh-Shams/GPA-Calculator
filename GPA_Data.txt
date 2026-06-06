@@ -1,0 +1,229 @@
+Grade: A
+Weight: 3
+
+Grade: B+
+Weight: 4
+
+Grade: B
+Weight: 3
+
+GPA: 3.432
+
+------------------------------------------------------
+Grade: A-
+Weight: 3
+
+Grade: B-
+Weight: 3
+
+GPA: 3.17
+
+------------------------------------------------------
+Grade: A-
+Weight: 3
+
+Grade: B
+Weight: 3
+
+Grade: C+
+Weight: 4
+
+GPA: 2.933
+
+------------------------------------------------------
+Grade: A-
+Weight: 3
+
+Grade: B
+Weight: 3
+
+Grade: C+
+Weight: 4
+
+GPA: 2.933
+
+------------------------------------------------------
+Grade: A
+Weight: 3
+
+Grade: B+
+Weight: 4
+
+Grade: D+
+Weight: 5
+
+GPA: 2.6641666666666666
+
+------------------------------------------------------
+Grade: A-
+Weight: 3
+
+Grade: B
+Weight: 5
+
+GPA: 3.2512499999999998
+
+------------------------------------------------------
+Grade: B
+Weight: 3
+
+Grade: B+
+Weight: 4
+
+Grade: A-
+Weight: 3
+
+Grade: B-
+Weight: 4
+
+Name of Save: NoneGPA: 3.0985714285714283
+
+------------------------------------------------------
+Grade: B
+Weight: 3
+
+Grade: C+
+Weight: 4
+
+Name of Save: test2
+GPA: 2.617142857142857
+
+------------------------------------------------------
+Grade: B-
+Weight: 3
+
+Grade: C
+Weight: 4
+
+GPA: 2.287142857142857
+Name of Save: test3
+
+------------------------------------------------------
+Grade: A
+Weight: 4
+
+Grade: C
+Weight: 4
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+<<<<<<< HEAD
+=======
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: B
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: B
+Weight: 3
+
+Grade: B
+Weight: 3
+
+Grade: A-
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+<<<<<<< HEAD
+GPA: 3.6950847457627116
+Name of Save: GPA as of end of Spring 2026
+=======
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+GPA: 3.723230769230769
+Name of Save: Potential GPA if earned all As for remaining class
+>>>>>>> ae7808d653b2696b6e48f91f4729c4894c0f8126
+
+------------------------------------------------------
+Grade: A-
+Weight: 3
+
+Grade: B
+Weight: 3
+
+Grade: A
+Weight: 3
+
+GPA: 3.5566666666666666
+Name of Save: test,txt
+
+------------------------------------------------------
+Grade: B+
+Weight: 3
+
+Grade: B+
+Weight: 3
+
+Grade: B+
+Weight: 3
+
+Grade: B+
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: A
+Weight: 3
+
+Grade: B
+Weight: 3
+
+Grade: B
+Weight: 3
+
+GPA: 3.3333333333333335
+Name of Save: test.txt
+
+------------------------------------------------------
+Grade: A-
+Weight: 4
+
+Grade: B
+Weight: 3
+
+Grade: A
+Weight: 5
+
+GPA: 3.64
+Name of Save: test2
+
+------------------------------------------------------
